@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechPower - PCs de Alta Performance</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+     Navbar 
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <i class="fas fa-desktop me-2"></i>TechPower
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">Sobre</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Depoimentos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pricing">Preços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contato</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-primary ms-2" href="#pricing">Comprar Agora</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+     Hero Section 
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <h1 class="hero-title mb-4">
+                        Desperte Seu <span class="text-primary">Potencial Gaming</span>
+                    </h1>
+                    <p class="hero-subtitle mb-4">
+                        PCs de alta performance para gamers e profissionais que não aceitam menos que a excelência. 
+                        Tecnologia de ponta, qualidade premium e suporte especializado.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#pricing" class="btn btn-primary btn-lg me-3">
+                            <i class="fas fa-shopping-cart me-2"></i>Comprar Agora
+                        </a>
+                        <a href="#about" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-info-circle me-2"></i>Saiba Mais
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image">
+                        <img src="/placeholder.svg?height=500&width=600" 
+                             alt="PC Gamer de Alta Performance" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     About Section 
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="/placeholder.svg?height=400&width=500" 
+                         alt="Montagem Profissional" class="img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="section-title mb-4">Excelência em Cada Componente</h2>
+                    <p class="lead mb-4">
+                        Há mais de 10 anos no mercado, a TechPower é referência em PCs de alta performance. 
+                        Cada máquina é cuidadosamente montada com os melhores componentes do mercado.
+                    </p>
+                    <div class="feature-list">
+                        <div class="feature-item mb-3">
+                            <i class="fas fa-check-circle text-primary me-3"></i>
+                            <span>Componentes premium selecionados</span>
+                        </div>
+                        <div class="feature-item mb-3">
+                            <i class="fas fa-check-circle text-primary me-3"></i>
+                            <span>Garantia estendida de 3 anos</span>
+                        </div>
+                        <div class="feature-item mb-3">
+                            <i class="fas fa-check-circle text-primary me-3"></i>
+                            <span>Suporte técnico especializado</span>
+                        </div>
+                        <div class="feature-item mb-3">
+                            <i class="fas fa-check-circle text-primary me-3"></i>
+                            <span>Entrega e instalação gratuita</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Testimonials Section 
+    <section id="testimonials" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">O Que Nossos Clientes Dizem</h2>
+                    <p class="section-subtitle">Mais de 5.000 clientes satisfeitos em todo o Brasil</p>
+                </div>
+            </div>
+            <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="testimonial-card">
+                                    <div class="stars mb-3">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "Incrível! Meu PC chegou perfeito e roda todos os jogos no ultra. 
+                                        Atendimento nota 10!"
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <strong>Carlos Silva</strong>
+                                        <small class="text-muted d-block">Gamer Profissional</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="testimonial-card">
+                                    <div class="stars mb-3">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "Para trabalho com edição de vídeo, não poderia ter escolha melhor. 
+                                        Performance excepcional!"
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <strong>Ana Costa</strong>
+                                        <small class="text-muted d-block">Designer Gráfica</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="testimonial-card">
+                                    <div class="stars mb-3">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "Qualidade impecável e entrega rápida. Recomendo para todos os amigos!"
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <strong>Roberto Lima</strong>
+                                        <small class="text-muted d-block">Desenvolvedor</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <div class="testimonial-card">
+                                    <div class="stars mb-3">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "Suporte técnico excepcional. Sempre prontos para ajudar quando preciso."
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <strong>Marina Santos</strong>
+                                        <small class="text-muted d-block">Streamer</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="testimonial-card">
+                                    <div class="stars mb-3">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "Melhor investimento que fiz. PC potente e silencioso, perfeito para trabalho."
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <strong>Pedro Oliveira</strong>
+                                        <small class="text-muted d-block">Arquiteto</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <div class="testimonial-card">
+                                    <div class="stars mb-3">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                    </div>
+                                    <p class="testimonial-text">
+                                        "Configuração personalizada perfeita. Atendeu todas as minhas necessidades!"
+                                    </p>
+                                    <div class="testimonial-author">
+                                        <strong>Julia Ferreira</strong>
+                                        <small class="text-muted d-block">Engenheira</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+     Pricing Section 
+    <section id="pricing" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Escolha Seu PC Ideal</h2>
+                    <p class="section-subtitle">Configurações para todos os perfis e orçamentos</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Gaming Essential</h3>
+                            <div class="price">
+                                <span class="currency">R$</span>
+                                <span class="amount">2.999</span>
+                                <span class="period">/à vista</span>
+                            </div>
+                        </div>
+                        <div class="pricing-features">
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-primary me-2"></i>AMD Ryzen 5 5600G</li>
+                                <li><i class="fas fa-check text-primary me-2"></i>16GB RAM DDR4</li>
+                                <li><i class="fas fa-check text-primary me-2"></i>SSD 512GB NVMe</li>
+                                <li><i class="fas fa-check text-primary me-2"></i>GTX 1660 Super</li>
+                                <li><i class="fas fa-check text-primary me-2"></i>Fonte 600W 80+ Bronze</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-footer">
+                            <!-- Corrigindo botão para abrir modal de checkout -->
+                            <button class="btn btn-outline-primary btn-lg w-100" onclick="openCheckout('Gaming Essential', 2999, 'AMD Ryzen 5 5600G, 16GB RAM DDR4, SSD 512GB NVMe, GTX 1660 Super, Fonte 600W 80+ Bronze')">
+                                <i class="fas fa-shopping-cart me-2"></i>Comprar Agora
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pricing-card featured">
+                        <div class="pricing-badge">Mais Popular</div>
+                        <div class="pricing-header">
+                            <h3>Gaming Pro</h3>
+                            <div class="price">
+                                <span class="currency">R$</span>
+                                <span class="amount">4.999</span>
+                                <span class="period">/à vista</span>
+                            </div>
+                        </div>
+                        <div class="pricing-features">
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-primary me-2"></i>AMD Ryzen 7 5700X</li>
+                                <li><i class="fas fa-check text-primary me-2"></i>32GB RAM DDR4</li>
+                                <li><i class="fas fa-check text-primary me-2"></i>SSD 1TB NVMe</li>
+                                <li><i class="fas fa-check text-primary me-2"></i>RTX 3070</li>
+                                <li><i class="fas fa-check text-primary me-2"></i>Fonte 750W 80+ Gold</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-footer">
+                            <!-- Corrigindo botão para abrir modal de checkout -->
+                            <button class="btn btn-primary btn-lg w-100" onclick="openCheckout('Gaming Pro', 4999, 'AMD Ryzen 7 5700X, 32GB RAM DDR4, SSD 1TB NVMe, RTX 3070, Fonte 750W 80+ Gold')">
+                                <i class="fas fa-shopping-cart me-2"></i>Comprar Agora
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="pricing-card">
+                        <div class="pricing-header">
+                            <h3>Gaming Ultimate</h3>
+                            <div class="price">
+                                <span class="currency">R$</span>
+                                <span class="amount">7.999</span>
+                                <span class="period">/à vista</span>
+                            </div>
+                        </div>
+                        <div class="pricing-features">
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-primary me-2"></i>AMD Ryzen 9 5900X</li>
+                                <li><i class="fas fa-check text-primary me-2"></i>32GB RAM DDR4</li>
+                                <li><i class="fas fa-check text-primary me-2"></i>SSD 2TB NVMe</li>
+                                <li><i class="fas fa-check text-primary me-2"></i>RTX 4070</li>
+                                <li><i class="fas fa-check text-primary me-2"></i>Fonte 850W 80+ Gold</li>
+                            </ul>
+                        </div>
+                        <div class="pricing-footer">
+                            <!-- Corrigindo botão para abrir modal de checkout -->
+                            <button class="btn btn-outline-primary btn-lg w-100" onclick="openCheckout('Gaming Ultimate', 7999, 'AMD Ryzen 9 5900X, 32GB RAM DDR4, SSD 2TB NVMe, RTX 4070, Fonte 850W 80+ Gold')">
+                                <i class="fas fa-shopping-cart me-2"></i>Comprar Agora
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Contact Section 
+    <section id="contact" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Entre em Contato</h2>
+                    <p class="section-subtitle">Tire suas dúvidas ou solicite um orçamento personalizado</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form id="contactForm" class="contact-form">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="name" class="form-label">Nome Completo</label>
+                                <input type="text" class="form-control" id="name" name="name" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="email" class="form-label">E-mail</label>
+                                <input type="email" class="form-control" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Mensagem</label>
+                            <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="fas fa-paper-plane me-2"></i>Enviar Mensagem
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     FAQ Section 
+    <section id="faq" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="section-title">Perguntas Frequentes</h2>
+                    <p class="section-subtitle">Esclarecemos as principais dúvidas dos nossos clientes</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    Qual é o prazo de entrega?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    O prazo de entrega varia de 5 a 10 dias úteis, dependendo da configuração escolhida e sua localização. 
+                                    PCs em estoque são enviados em até 2 dias úteis.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Vocês oferecem garantia?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Sim! Oferecemos garantia estendida de 3 anos para todos os nossos PCs, cobrindo peças e mão de obra. 
+                                    Também temos suporte técnico especializado durante todo o período.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Posso personalizar a configuração?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Claro! Oferecemos configurações totalmente personalizadas. Entre em contato conosco e 
+                                    nossos especialistas criarão o PC perfeito para suas necessidades e orçamento.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    Vocês fazem instalação?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Sim! Oferecemos serviço de entrega e instalação gratuita para clientes da Grande São Paulo. 
+                                    Para outras regiões, consulte as condições especiais.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    Quais formas de pagamento vocês aceitam?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Aceitamos cartão de crédito (até 12x), débito, PIX, boleto bancário e transferência. 
+                                    Para pagamento à vista, oferecemos desconto especial de até 10%.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     Footer 
+    <footer class="footer py-5 bg-dark text-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">
+                        <i class="fas fa-desktop me-2"></i>TechPower
+                    </h5>
+                    <p class="mb-3">
+                        Especialistas em PCs de alta performance para gamers e profissionais. 
+                        Qualidade, confiabilidade e suporte técnico de excelência.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="text-light me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="text-light me-3"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="mb-3">Links Rápidos</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-light text-decoration-none">Início</a></li>
+                        <li><a href="#about" class="text-light text-decoration-none">Sobre</a></li>
+                        <li><a href="#pricing" class="text-light text-decoration-none">Produtos</a></li>
+                        <li><a href="#contact" class="text-light text-decoration-none">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="mb-3">Suporte</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#faq" class="text-light text-decoration-none">FAQ</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Garantia</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Suporte Técnico</a></li>
+                        <li><a href="#" class="text-light text-decoration-none">Política de Privacidade</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h6 class="mb-3">Contato</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="fas fa-phone me-2"></i>
+                            (11) 9999-9999
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-envelope me-2"></i>
+                            contato@techpower.com.br
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            São Paulo, SP
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 TechPower. Todos os direitos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Desenvolvido com <i class="fas fa-heart text-danger"></i> para gamers</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Adicionando modal de checkout -->
+    <!-- Checkout Modal -->
+    <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="checkoutModalLabel">
+                        <i class="fas fa-shopping-cart me-2"></i>Finalizar Compra
+                    </h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <h6 class="mb-3">Produto Selecionado</h6>
+                            <div class="product-summary p-3 bg-light rounded">
+                                <h5 id="selectedProduct" class="mb-2"></h5>
+                                <p id="selectedSpecs" class="text-muted small mb-2"></p>
+                                <div class="price-display">
+                                    <span class="h4 text-primary" id="selectedPrice"></span>
+                                    <small class="text-muted"> à vista</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <h6 class="mb-3">Seus Dados</h6>
+                            <form id="checkoutForm">
+                                <div class="mb-3">
+                                    <label for="customerName" class="form-label">Nome Completo</label>
+                                    <input type="text" class="form-control" id="customerName" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="customerPhone" class="form-label">WhatsApp</label>
+                                    <input type="tel" class="form-control" id="customerPhone" placeholder="(11) 99999-9999" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="customerEmail" class="form-label">E-mail</label>
+                                    <input type="email" class="form-control" id="customerEmail" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="customerCity" class="form-label">Cidade</label>
+                                    <input type="text" class="form-control" id="customerCity" required>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-success" onclick="finalizePurchase()">
+                        <i class="fab fa-whatsapp me-2"></i>Finalizar via WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
